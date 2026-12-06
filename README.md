@@ -62,7 +62,6 @@
 ## 📚 References  
 
 - [Machine Learning Playlist](https://www.youtube.com/watch?v=vStJoetOxJg&list=PLkDaE6sCZn6FNC6YRfRQc_FbeQrF8BwGI) 
-- [Logistic Regression](https://www.youtube.com/watch?v=S6iuhdYsGC8&t)
 - [K-Means Clustering implementation](https://www.youtube.com/watch?v=5w5iUbTlpMQ&)
 - [PCA implementation](https://www.youtube.com/watch?v=Rjr62b_h7S4)
 - [NumPy Documentation](https://numpy.org/doc/)  
