@@ -1,4 +1,4 @@
-# Task 5: Unsupervised Learning
+# Task 5: Unsupervised Learning and Behaviour Tree
 
 
 <p align="center">
@@ -34,25 +34,43 @@
 
 2. Before applying K-Means, perform **feature scaling** and **PCA (Principal Component Analysis)** for **dimensionality reduction and preprocessing**.  
    - Explain the **variance retained** and justify your choice of the number of principal components.
+---
 
-3. Write a **brief report on Support Vector Machines (SVM)**.
+## 🌳 Behaviour Trees (Report)
+
+### 🎯 Objective
+
+Research and prepare a structured technical report on **Behaviour Trees (BTs)** and their role in autonomous robotics and AI decision-making.
+
+> **Note:** Only a written report is required for this sub-task—no code implementation is needed.
 
 ---
 
+### 📋 Report Requirements
+
+1. **Core Concepts:** Explain how a Behaviour Tree executes using the `tick()` mechanism, the three node return statuses (`SUCCESS`, `FAILURE`, `RUNNING`), and the role of a shared **Blackboard**.
+2. **Node Types:** Describe the function and use cases of:
+   - **Control Flow (Composite) Nodes:** `Sequence`, `Fallback` (`Selector`), and `Parallel`
+   - **Decorator Nodes:** e.g., `Inverter`, `Repeater`, `Retry`
+   - **Execution (Leaf) Nodes:** `Condition` and `Action` nodes
+3. **Formatting:** Submit the report as a cleanly structured **PDF** or **Markdown** file with headings, diagrams, and references.
+
+
+
 ---
+## 🛠️ Folder Structure  
 
-## 📋 Deliverables  
 
-1. Python code implementing:  
-   - K-Means clustering (from scratch)  
-   - PCA preprocessing  
-   - Cluster visualization and interpretation   
-
-2. Report/documentation covering:  
-   - SVM explanation
+```
+YourRepoName/
+├── Task_5/
+│   ├── K-Means/
+│   │   └── K-Means.ipynb
+│   └── Behaviour_Trees/
+│       └── behaviour_trees_report.pdf   # (or .md)
+```
 
 ---
-
 ## Dataset
 
 - [Dry_Beans_Dataset](datasets/Dry_Beans_Dataset.csv) → dataset for K-Means and PCA
